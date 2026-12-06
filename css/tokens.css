@@ -1,0 +1,99 @@
+:root {
+  /* Palette (info.md) */
+  --color-bg: #050505;
+  --color-surface: #0d0d0d;
+  --color-surface-raised: #141414;
+  --color-border: #1f1f1f;
+
+  --color-green: #00e800;
+  --color-green-bright: #2bff2b;
+  --color-green-dark: #00a800;
+
+  --color-text: #f2f2f2;
+  --color-text-muted: #8a8a8a;
+  --color-text-legal: #d0d0d0;
+
+  /* Overlays */
+  --overlay-hero: rgba(5, 5, 5, 0.72);
+  --overlay-hero-edge: rgba(5, 5, 5, 0.92);
+  --overlay-gallery: rgba(5, 5, 5, 0.24);
+  --glow-green-tight: 0 0 12px rgba(43, 255, 43, 0.28);
+
+  /* Typography (system stacks, zero external requests) */
+  --font-display: "Bahnschrift", "DIN Alternate", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: clamp(1.25rem, 1.1rem + 0.7vw, 1.5rem);
+  --text-xl: clamp(1.5rem, 1.2rem + 1.4vw, 2.25rem);
+  --text-hero: clamp(2.5rem, 1.75rem + 3.6vw, 4.5rem);
+
+  --leading-tight: 1.05;
+  --leading-snug: 1.25;
+  --leading-base: 1.55;
+
+  --tracking-tight: -0.03em;
+  --tracking-wide: 0.12em;
+
+  /* Spacing scale: 4 / 8 / 16 / 24 / 32 / 48 / 64 / 96 */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-96: 96px;
+
+  /* Layout */
+  --container-max: 1120px;
+  --header-height: 64px;
+
+  /* Sharp shape language: zero radius, consistent clipped corners */
+  --radius-none: 0px;
+  --cut-sm: 8px;
+  --cut-md: 12px;
+  --cut-section: 28px;
+
+  --clip-sm: polygon(
+    0 0,
+    calc(100% - var(--cut-sm)) 0,
+    100% var(--cut-sm),
+    100% 100%,
+    var(--cut-sm) 100%,
+    0 calc(100% - var(--cut-sm))
+  );
+  --clip-sm-inner: polygon(
+    0 0,
+    calc(100% - (var(--cut-sm) - 0.5px)) 0,
+    100% calc(var(--cut-sm) - 0.5px),
+    100% 100%,
+    calc(var(--cut-sm) - 0.5px) 100%,
+    0 calc(100% - (var(--cut-sm) - 0.5px))
+  );
+  --clip-md: polygon(
+    0 0,
+    calc(100% - var(--cut-md)) 0,
+    100% var(--cut-md),
+    100% 100%,
+    var(--cut-md) 100%,
+    0 calc(100% - var(--cut-md))
+  );
+  --clip-md-inner: polygon(
+    0 0,
+    calc(100% - (var(--cut-md) - 0.5px)) 0,
+    100% calc(var(--cut-md) - 0.5px),
+    100% 100%,
+    calc(var(--cut-md) - 0.5px) 100%,
+    0 calc(100% - (var(--cut-md) - 0.5px))
+  );
+
+  /* Motion */
+  --ease-sharp: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 140ms;
+  --dur-mid: 180ms;
+}
